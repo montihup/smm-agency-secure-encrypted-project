@@ -1,0 +1,11 @@
+.modal{position:fixed;inset:0;z-index:100;display:none;place-items:center;padding:20px;background:rgba(0,0,0,.54)}
+.modal.show{display:grid}
+.modal-panel{width:min(620px,100%);background:var(--surface);border:1px solid var(--line);border-radius:28px;box-shadow:var(--shadow);padding:24px;display:grid;gap:18px}
+.modal-head{display:flex;justify-content:space-between;gap:16px;align-items:center}
+.modal-close{width:40px;height:40px;border-radius:14px;background:var(--surface-2);font-weight:950;color:var(--text)}
+.modal-body{color:var(--muted)}
+.modal-actions{display:flex;gap:12px;flex-wrap:wrap}
+.reveal{opacity:0;transform:translateY(16px);transition:.55s ease}
+.reveal.visible{opacity:1;transform:translateY(0)}
+.skip-link{position:absolute;left:-999px;top:auto}
+.skip-link:focus{left:12px;top:12px;z-index:999;background:var(--surface);padding:10px;border-radius:12px}

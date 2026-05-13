@@ -1,0 +1,19 @@
+.service-card{display:grid;gap:14px;transition:var(--speed)}
+.service-card:hover{transform:translateY(-6px)}
+.icon-box{width:50px;height:50px;border-radius:18px;display:grid;place-items:center;background:linear-gradient(135deg,var(--accent),var(--accent-2));color:white;font-weight:950}
+.case-card{overflow:hidden;padding:0}
+.case-cover{height:190px;background:linear-gradient(135deg,var(--accent),var(--accent-2));display:flex;align-items:end;padding:18px;color:white}
+.case-body{padding:22px;display:grid;gap:14px}
+.case-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.case-stats div{padding:12px;border-radius:16px;background:var(--surface-2)}
+.case-stats b{display:block;font-size:18px}
+.plan-card{display:grid;gap:18px;position:relative}
+.plan-card.popular{border:2px solid var(--accent)}
+.price{font-size:42px;font-weight:950;letter-spacing:-.05em}
+.price small{font-size:15px;color:var(--muted)}
+.features{display:grid;gap:10px}
+.features li::before{content:"✓";color:var(--ok);font-weight:900;margin-right:9px}
+.team-card{text-align:center}
+.avatar{width:86px;height:86px;margin:0 auto 14px;border-radius:28px;background:linear-gradient(135deg,var(--accent-2),var(--accent-3));display:grid;place-items:center;color:white;font-size:30px;font-weight:950}
+.quote{display:grid;gap:12px}
+.stars{color:var(--accent-3);letter-spacing:2px}

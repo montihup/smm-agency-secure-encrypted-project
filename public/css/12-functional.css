@@ -1,0 +1,14 @@
+.promo-box{display:grid;grid-template-columns:1fr auto;gap:16px;align-items:center;margin-bottom:22px}
+.promo-actions{display:flex;gap:10px}
+.promo-actions input{border:1px solid var(--line);border-radius:16px;padding:12px 14px;background:var(--surface);color:var(--text)}
+.promo-status{color:var(--accent);font-weight:900}
+.old-price{display:block;text-decoration:line-through;color:var(--muted)}
+.advisor-card,.booking-card{display:grid;gap:18px}
+.choice-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:8px}
+.choice input{display:none}
+.choice span,.slot{display:block;padding:13px;border:1px solid var(--line);border-radius:16px;background:var(--surface);color:var(--text);font-weight:800;text-align:left}
+.choice input:checked+span,.slot.active{border-color:var(--accent);background:var(--surface-2);color:var(--accent)}
+.advisor-result{padding:16px;border-radius:18px;background:var(--surface-2)}
+.advisor-result b{display:block;font-size:32px;color:var(--accent)}
+.slot-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+@media (max-width:760px){.promo-box,.choice-grid,.slot-grid{grid-template-columns:1fr}.promo-actions{flex-direction:column}}

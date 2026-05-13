@@ -1,0 +1,2 @@
+:root{--bg:#f7f7fb;--surface:#ffffff;--surface-2:#f0f2ff;--text:#000000;--muted:#1f2430;--line:#e2e5f0;--accent:#6c5ce7;--accent-2:#00c2ff;--accent-3:#ff7a59;--ok:#18a058;--danger:#d92d20;--shadow:0 24px 70px rgba(34,36,54,.12);--radius:24px;--radius-sm:16px;--container:1180px;--speed:.25s}
+body.dark{--bg:#10111a;--surface:#171927;--surface-2:#202437;--text:#f7f7ff;--muted:#a6abbd;--line:#30364d;--shadow:0 24px 70px rgba(0,0,0,.35)}

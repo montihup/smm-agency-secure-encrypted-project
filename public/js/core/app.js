@@ -1,0 +1,44 @@
+window.SMM.renderAll = function(){
+  window.SMM.renderHero();
+  window.SMM.renderMetrics();
+  window.SMM.renderServices();
+  window.SMM.renderProcess();
+  window.SMM.renderAdvisor();
+  window.SMM.renderCases();
+  window.SMM.renderPricing();
+  window.SMM.renderCalculator();
+  window.SMM.renderBooking();
+  window.SMM.renderContentPlan();
+  window.SMM.renderTeam();
+  window.SMM.renderIntegrations();
+  window.SMM.renderAudit();
+  window.SMM.renderTestimonials();
+  window.SMM.renderFAQ();
+  window.SMM.renderContacts();
+  window.SMM.renderCookie();
+  window.SMM.renderNewsletterBox();
+};
+window.SMM.bindAll = function(){
+  window.SMM.$('[data-year]').textContent = new Date().getFullYear();
+  window.SMM.bindTheme();
+  window.SMM.bindMenu();
+  window.SMM.bindScroll();
+  window.SMM.bindCaseFilters();
+  window.SMM.bindPricing();
+  window.SMM.bindServiceButtons();
+  window.SMM.bindCalculator();
+  window.SMM.bindBooking();
+  window.SMM.bindAdvisor();
+  window.SMM.bindFAQ();
+  window.SMM.bindForm();
+  window.SMM.bindLeadButtons();
+  window.SMM.bindModalButtons();
+  window.SMM.bindModalClose();
+  window.SMM.bindCookie();
+  window.SMM.bindNewsletter();
+  window.SMM.observeReveal();
+};
+document.addEventListener('DOMContentLoaded', function(){
+  window.SMM.renderAll();
+  window.SMM.bindAll();
+});
